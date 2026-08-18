@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import NavBar from "../components/Navbar";
 import Footer from "../components/Footer";
-import { Globe, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { useState } from "react";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
