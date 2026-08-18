@@ -109,21 +109,16 @@ const Home = () => {
               className="w-full h-auto max-w-xs sm:rounded-2xl sm:max-w-sm md:max-w-md object-cover"
             />
 
-            {/* Top-left overlapping badge */}
-            <a
-              href="#"
-              className="absolute top-6 -left-6 sm:-left-10 flex items-center gap-2 bg-white shadow-md rounded-full px-4 py-2"
-            >
-              <div className="relative">
-                <span className="absolute bottom-4 left-0 bg-[#6AB536] border-white p-2 rounded-full">
-                  <HomeIcon className="w-3 h-3 text-white" />
-                </span>
+            <div className="absolute top-6 -left-6 sm:-left-10 flex items-center gap-3 bg-white shadow-md rounded-full px-4 py-2">
+              <div className="flex items-center justify-center bg-[#6AB536] p-2 rounded-full shrink-0">
+                <HomeIcon className="w-3.5 h-3.5 text-white" />
               </div>
-              <p className="text-xs font-medium text-gray-700">
-                <span>Real-time home tour</span> <br />
+              <p className="text-xs font-medium text-gray-700 leading-tight">
+                <span className="font-semibold">Real-time home tour</span>{" "}
+                <br />
                 We provide you with tour of properties
               </p>
-            </a>
+            </div>
 
             {/* Bottom-right overlapping badge */}
             <a
@@ -131,7 +126,8 @@ const Home = () => {
               className="absolute -bottom-6 -right-6 sm:-right-4 flex items-center gap-2 bg-white shadow-md rounded-full px-4 py-2"
             >
               <div className="relative">
-                <span className="absolute left-40 bottom-2 bg-[#6AB536] border-white p-2 rounded-full">
+                {/* Corrected hero floating badge icon position */}
+                <span className="flex items-center justify-center bg-[#6AB536] p-2 rounded-full shrink-0">
                   <ShoppingBag className="w-3 h-3 text-white" />
                 </span>
               </div>

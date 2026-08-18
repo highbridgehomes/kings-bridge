@@ -36,8 +36,23 @@ import RealEstate1 from "../assets/images/property-development.webp";
 import RealEstate2 from "../assets/images/sales-and-marketing.webp";
 import RealEstate3 from "../assets/images/estate-investment-advisory.webp";
 import RealEstate4 from "../assets/images/property-management.webp";
+import kapMainImage from "../assets/images/kap.jpg";
+import kapImage1 from "../assets/images/kap1.png";
+
+import kapImage2 from "../assets/images/kap2.jpg";
+import kapImage3 from "../assets/images/kap3.jpg";
+import kapImage4 from "../assets/images/kap4.jpg";
+import kapImage5 from "../assets/images/kap5.jpg";
 
 export const IMAGES = {
+  kapMainImage: kapMainImage,
+  kapImage1: kapImage1,
+
+  kapImage2: kapImage2,
+  kapImage3: kapImage3,
+  kapImage4: kapImage4,
+  kapImage5: kapImage5,
+
   kingsBridgeLogo: KingsBridgeLogo,
   kingsBridgeLogo2: KingsBridgeLogo2,
   archiDesign: ArchiDesign,

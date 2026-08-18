@@ -126,7 +126,7 @@ const Footer = () => {
                 <li>
                   <a
                     className="flex items-center justify-center gap-1.5 ltr:sm:justify-start rtl:sm:justify-end"
-                    href="tel:+2349114017478"
+                    href="tel:+2349162732614"
                   >
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
@@ -144,7 +144,7 @@ const Footer = () => {
                     </svg>
 
                     <span className="flex-1 text-gray-200">
-                      Front Desk: (+234) 911 401 7478
+                      Front Desk: (+234) 916 273 2614
                     </span>
                   </a>
                 </li>
@@ -262,7 +262,7 @@ const Footer = () => {
             </div>
 
             <p className="mt-4 text-center sm:text-left">
-              &copy; 2025 Kingsbridge. All Rights Reserved.
+              &copy; 2026 Kingsbridge. All Rights Reserved.
             </p>
           </div>
         </div>
