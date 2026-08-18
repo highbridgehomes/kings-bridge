@@ -15,7 +15,7 @@ const Contact = () => {
   });
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = e.target;
     setFormData((prevData) => ({ ...prevData, [name]: value }));
@@ -137,7 +137,7 @@ const Contact = () => {
           {/* Contact Info */}
           <div
             data-aos="fade-left"
-            className=" space-y-8 flex flex-col justify-between h-full sm:p-6 p-4 border border-gray-200 shadow-md rounded-2xl"
+            className=" space-y-8 flex flex-col  h-fit sm:p-6 p-4 border border-gray-200 shadow-md rounded-2xl"
           >
             {/* Address */}
             <div className="flex items-start gap-4">
@@ -170,24 +170,8 @@ const Contact = () => {
               <Phone className="w-4 h-4 text-[#6AB536] mt-1 flex-shrink-0" />
               <div>
                 <h4 className="text-md font-semibold text-gray-800">Phone</h4>
-                <a href="tel:+2349114017478" className="text-gray-600">
-                  (+234) 911 401 7478
-                </a>
-              </div>
-            </div>
-
-            {/* Website */}
-            <div className="flex items-start gap-4">
-              <Globe className="w-4 h-4 text-[#6AB536] mt-1 flex-shrink-0" />
-              <div>
-                <h4 className="text-md font-semibold text-gray-800">Website</h4>
-                <a
-                  href="https://kingsbridgeltd.com/"
-                  className="text-gray-600"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  www.kingsbridgeltd.com
+                <a href="tel:+2349162732614" className="text-gray-600">
+                  (+234) 916 273 2614
                 </a>
               </div>
             </div>
