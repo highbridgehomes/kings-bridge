@@ -37,7 +37,7 @@ import RealEstate2 from "../assets/images/sales-and-marketing.webp";
 import RealEstate3 from "../assets/images/estate-investment-advisory.webp";
 import RealEstate4 from "../assets/images/property-management.webp";
 import kapMainImage from "../assets/images/kap.jpg";
-import kapImage1 from "../assets/images/kap1.png";
+import kapImage1 from "../assets/images/kap1.jpg";
 
 import kapImage2 from "../assets/images/kap2.jpg";
 import kapImage3 from "../assets/images/kap3.jpg";

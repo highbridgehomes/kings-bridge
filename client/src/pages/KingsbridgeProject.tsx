@@ -67,169 +67,158 @@ interface FaqSection {
 const kapPropertyData: PropertyData = {
   title: "Kingsbridge Aviation Plaza",
   status: "Available",
-  location: "Old/New Ife Road, Adegbayi-Alakia, Airport Area, Ibadan",
+  location:
+    "Off Lagos-Ibadan Expressway, Ade Ojo Estate, Old Ife Road, Sawmill, Ibadan, Oyo State",
   image: IMAGES.kapMainImage,
   tagline: "Premium Commercial Suites in the Heart of Ibadan's Aviation Hub",
   description: [
-    "Kingsbridge Aviation Plaza (KAP) is a premier commercial development strategically located facing Old/New Ife Road, Adegbayi-Alakia, Airport Area Ibadan. This ultra-modern business hub is a joint venture between Kingsbridge Construction and Facility Management Ltd (a member of Highbridge Group) and the Oyo State Government.",
-    "The project offers versatile premium business spaces spanning the Ground, First, and Second floors, designed to cater to various business needs. With a Certificate of Occupancy and Joint Venture agreement with the Oyo State Government, your investment is secured with absolute legal security.",
-    "KAP features advanced amenities including 24/7 reliable power supply with dedicated backup generators, state-of-the-art fire detection and suppression systems, advanced security architecture with CCTV surveillance and access control, professional facility management, modern waste management systems, and paved internal road networks.",
+    "Kingsbridge Aviation Plaza (KAP) is a commercial destination for business, shopping, and investment in Ibadan. The development is located off the Lagos-Ibadan Expressway, at Ade Ojo Estate, Old Ife Road, Sawmill, Ibadan, Oyo State.",
+    "The plaza offers commercial spaces across the Ground, First, and Second floors, with suite options in the Luxury and Royal categories. Available options range from 22 SQM to 223 SQM, including business suites suitable for a variety of commercial uses.",
+    "Kingsbridge Aviation Plaza is developed by Kingsbridge Construction and Facility Management Limited in partnership with the Oyo State Government.",
   ],
   document: {
     subscription: KAPSubscriptionForm,
     brochure: "#",
   },
   pricing: [
+    // LUXURY — STANDARD EXECUTIVE BUSINESS SUITE (22 SQM)
     {
-      size: "Starter Business Suite (Ground Floor - Starting from 18 SQM)",
-      price: "₦25,000,000",
-    },
-    {
-      size: "Starter Business Suite (1st Floor - Starting from 18 SQM)",
-      price: "₦24,000,000",
-    },
-    {
-      size: "Starter Business Suite (2nd Floor - Starting from 18 SQM)",
-      price: "₦23,000,000",
-    },
-    {
-      size: "Standard Business Suite (Ground Floor - Starting from 20 SQM)",
-      price: "₦28,000,000",
-    },
-    {
-      size: "Standard Business Suite (1st Floor - Starting from 20 SQM)",
-      price: "₦27,000,000",
-    },
-    {
-      size: "Standard Business Suite (2nd Floor - Starting from 20 SQM)",
-      price: "₦26,000,000",
-    },
-    {
-      size: "Standard Executive Business Suite (Ground Floor - 22 SQM)",
+      size: "LUXURY — Standard Executive Business Suite (Ground Floor — 22 SQM)",
       price: "₦32,000,000",
     },
     {
-      size: "Standard Executive Business Suite (1st Floor - 22 SQM)",
+      size: "LUXURY — Standard Executive Business Suite (First Floor — 22 SQM)",
       price: "₦31,000,000",
     },
     {
-      size: "Standard Executive Business Suite (2nd Floor - 22 SQM)",
+      size: "LUXURY — Standard Executive Business Suite (Second Floor — 22 SQM)",
       price: "₦30,000,000",
     },
+
+    // LUXURY — CLASSIC BUSINESS SUITE (23 SQM)
     {
-      size: "Classic Business Suite (Ground Floor - Starting from 23 SQM)",
+      size: "LUXURY — Classic Business Suite (Ground Floor — 23 SQM)",
       price: "₦33,000,000",
     },
     {
-      size: "Classic Business Suite (1st Floor - Starting from 23 SQM)",
+      size: "LUXURY — Classic Business Suite (First Floor — 23 SQM)",
       price: "₦32,000,000",
     },
     {
-      size: "Classic Business Suite (2nd Floor - Starting from 23 SQM)",
+      size: "LUXURY — Classic Business Suite (Second Floor — 23 SQM)",
       price: "₦31,000,000",
     },
+
+    // LUXURY — CLASSIC EXECUTIVE BUSINESS SUITE (35 SQM)
     {
-      size: "Classic Executive Business Suite (Ground Floor - Starting from 35 SQM)",
+      size: "LUXURY — Classic Executive Business Suite (Ground Floor — 35 SQM)",
       price: "₦37,000,000",
     },
     {
-      size: "Classic Executive Business Suite (1st Floor - Starting from 35 SQM)",
+      size: "LUXURY — Classic Executive Business Suite (First Floor — 35 SQM)",
       price: "₦36,000,000",
     },
     {
-      size: "Classic Executive Business Suite (2nd Floor - Starting from 35 SQM)",
+      size: "LUXURY — Classic Executive Business Suite (Second Floor — 35 SQM)",
       price: "₦35,000,000",
     },
+
+    // LUXURY — PREMIUM BUSINESS SUITE (48 SQM)
     {
-      size: "Premium Business Suite (Ground Floor - Starting from 48 SQM)",
+      size: "LUXURY — Premium Business Suite (Ground Floor — 48 SQM)",
       price: "₦45,000,000",
     },
     {
-      size: "Premium Business Suite (1st Floor - Starting from 48 SQM)",
-      price: "₦45,000,000",
-    },
-    {
-      size: "Premium Business Suite (2nd Floor - Starting from 48 SQM)",
+      size: "LUXURY — Premium Business Suite (First Floor — 48 SQM)",
       price: "₦44,000,000",
     },
     {
-      size: "Premium Executive Business Suite (Ground Floor - Starting from 63 SQM)",
+      size: "LUXURY — Premium Business Suite (Second Floor — 48 SQM)",
+      price: "₦43,000,000",
+    },
+
+    // LUXURY — PREMIUM EXECUTIVE BUSINESS SUITE (63 SQM)
+    {
+      size: "LUXURY — Premium Executive Business Suite (Ground Floor — 63 SQM)",
       price: "₦70,000,000",
     },
     {
-      size: "Premium Executive Business Suite (1st Floor - Starting from 63 SQM)",
+      size: "LUXURY — Premium Executive Business Suite (First Floor — 63 SQM)",
       price: "₦69,000,000",
     },
     {
-      size: "Premium Executive Business Suite (2nd Floor - Starting from 63 SQM)",
+      size: "LUXURY — Premium Executive Business Suite (Second Floor — 63 SQM)",
       price: "₦68,000,000",
     },
+
+    // LUXURY — BUSINESS SUITE (SUPERMARKET) (223 SQM)
     {
-      size: "Business Suite Supermarket (Ground Floor - Starting from 223 SQM)",
+      size: "LUXURY — Business Suite (Supermarket) (Ground Floor — 223 SQM)",
       price: "₦180,000,000",
     },
     {
-      size: "Business Suite Supermarket (1st Floor - Starting from 223 SQM)",
+      size: "LUXURY — Business Suite (Supermarket) (First Floor — 223 SQM)",
       price: "₦175,000,000",
     },
     {
-      size: "Business Suite Supermarket (2nd Floor - Starting from 223 SQM)",
+      size: "LUXURY — Business Suite (Supermarket) (Second Floor — 223 SQM)",
       price: "₦170,000,000",
     },
+
+    // ROYAL — QUEEN BUSINESS SUITE (42 SQM)
     {
-      size: "Queen Business Suite (Ground Floor - Starting from 42 SQM)",
+      size: "ROYAL — Queen Business Suite (Ground Floor — 42 SQM)",
       price: "₦50,000,000",
     },
     {
-      size: "Queen Business Suite (1st Floor - Starting from 42 SQM)",
+      size: "ROYAL — Queen Business Suite (First Floor — 42 SQM)",
       price: "₦49,000,000",
     },
     {
-      size: "Queen Business Suite (2nd Floor - Starting from 42 SQM)",
+      size: "ROYAL — Queen Business Suite (Second Floor — 42 SQM)",
       price: "₦48,000,000",
     },
+
+    // ROYAL — KINGS BUSINESS SUITE (47 SQM)
     {
-      size: "Kings Business Suite (Ground Floor - Starting from 47 SQM)",
+      size: "ROYAL — Kings Business Suite (Ground Floor — 47 SQM)",
       price: "₦55,000,000",
     },
     {
-      size: "Kings Business Suite (1st Floor - Starting from 47 SQM)",
+      size: "ROYAL — Kings Business Suite (First Floor — 47 SQM)",
       price: "₦54,000,000",
     },
     {
-      size: "Kings Business Suite (2nd Floor - Starting from 47 SQM)",
+      size: "ROYAL — Kings Business Suite (Second Floor — 47 SQM)",
       price: "₦53,000,000",
     },
+
+    // ROYAL — ROYAL BUSINESS SUITE (50 SQM)
     {
-      size: "Royal Business Suite (Ground Floor - Starting from 50 SQM)",
+      size: "ROYAL — Royal Business Suite (Ground Floor — 50 SQM)",
       price: "₦60,000,000",
     },
     {
-      size: "Royal Business Suite (1st Floor - Starting from 50 SQM)",
+      size: "ROYAL — Royal Business Suite (First Floor — 50 SQM)",
       price: "₦59,000,000",
     },
     {
-      size: "Royal Business Suite (2nd Floor - Starting from 50 SQM)",
+      size: "ROYAL — Royal Business Suite (Second Floor — 50 SQM)",
       price: "₦58,000,000",
     },
   ],
+
   paymentPlan:
-    "6 Months Interest-Free Installment Plan OR 12 Months Installment with 10% Interest",
+    "Yes. A 6-month installment plan is available and is interest-free. The 12-month installment payment plan carries a 10% interest. Following the initial deposit, subsequent payments must be made on a strict monthly installment basis.",
   features: [
-    "Paved heavy-duty internal road networks",
-    "Pedestrian walkways",
-    "24/7 reliable power supply system",
-    "Dedicated backup generators",
-    "State-of-the-art fire detection system",
-    "Fire suppression and emergency response units",
-    "Advanced 24/7 security architecture",
-    "CCTV surveillance",
-    "Access control systems",
-    "Manned security guards",
+    "Paved, heavy-duty internal road and pedestrian networks",
+    "24/7 reliable power supply system with dedicated backup generators",
+    "State-of-the-art fire detection, suppression, and emergency response units",
+    "Advanced 24/7 security architecture, including CCTV surveillance, access control, and manned guards",
     "On-site administrative office",
-    "Professional automated facility management",
+    "Professional, automated facility management",
     "Modern waste management systems",
-    "Central drainage system",
+    "Central drainage",
     "Premium public conveniences",
   ],
   recreation: [
@@ -237,14 +226,9 @@ const kapPropertyData: PropertyData = {
     "Professional networking opportunities",
     "Strategic location near airport",
   ],
-  landmarks: [
-    "Old/New Ife Road",
-    "Adegbayi-Alakia",
-    "Airport Area Ibadan",
-    "Ibadan Airport",
-  ],
+  landmarks: ["Old/New Ife Road", "Adegbayi-Alakia", "Airport Area, Ibadan"],
   titleDoc:
-    "Certificate of Occupancy / Joint Venture with the Oyo State Government ensuring absolute legal security for your investment.",
+    "Certificate of Occupancy / Joint Venture with the Oyo State Government, ensuring absolute legal security for your investment.",
   videos: [],
   descriptionImage1: IMAGES.kapImage1,
   descriptionImage2: IMAGES.kapImage2,
@@ -339,7 +323,6 @@ export default function KingsbridgeProject() {
       <NavBar />
 
       <div className="bg-[#F9FCF7] min-h-screen text-gray-800 antialiased">
-        {/* Modal Lightbox */}
         {selectedImage && (
           <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
             <button
@@ -380,7 +363,6 @@ export default function KingsbridgeProject() {
           </div>
         )}
 
-        {/* Hero Section */}
         <section className="relative mt-4 h-[420px] sm:h-[500px] md:h-[550px] bg-gray-900 overflow-hidden">
           <div className="absolute inset-0">
             <img
@@ -405,7 +387,6 @@ export default function KingsbridgeProject() {
           </div>
         </section>
 
-        {/* Overview */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-5 space-y-4">
@@ -443,7 +424,6 @@ export default function KingsbridgeProject() {
           </div>
         </section>
 
-        {/* Gallery */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
             <div className="md:col-span-7 lg:col-span-8 overflow-hidden bg-gray-200 rounded-2xl aspect-[4/3] md:aspect-auto md:h-[520px]">
@@ -483,7 +463,6 @@ export default function KingsbridgeProject() {
           </div>
         </section>
 
-        {/* FAQ Accordion */}
         <section className="bg-white rounded-2xl max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 mb-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7 space-y-6">
@@ -571,7 +550,6 @@ export default function KingsbridgeProject() {
               </div>
             </div>
 
-            {/* Sticky Sidebar */}
             <div className="lg:col-span-5 lg:sticky lg:top-28 w-full max-w-md mx-auto">
               <div className="bg-[#F9FCF7] border border-gray-200 rounded-2xl p-8 shadow-sm space-y-6 text-center lg:text-left">
                 <div>
@@ -579,7 +557,14 @@ export default function KingsbridgeProject() {
                     Property Price (Starting From)
                   </span>
                   <p className="text-3xl font-bold text-gray-900">
-                    {property.pricing[0]?.price || "Contact for Price"}
+                    {property.pricing.reduce(
+                      (lowest, item) =>
+                        Number(item.price.replace(/[^0-9]/g, "")) <
+                        Number(lowest.replace(/[^0-9]/g, ""))
+                          ? item.price
+                          : lowest,
+                      property.pricing[0]?.price || "Contact for Price",
+                    )}
                   </p>
                 </div>
 

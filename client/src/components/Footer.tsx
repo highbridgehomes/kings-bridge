@@ -144,7 +144,8 @@ const Footer = () => {
                     </svg>
 
                     <span className="flex-1 text-gray-200">
-                      Front Desk: (+234) 916 273 2614
+                      Front Desk: (+234) 916 273 2614, (+234) 815 288 6217,
+                      (+234) 911 362 5216, (+234) 707 088 3345
                     </span>
                   </a>
                 </li>
@@ -173,6 +174,32 @@ const Footer = () => {
                   <address className="-mt-0.5 flex-1 text-gray-200 not-italic">
                     Head Office Address: KM 34 A&M COMPLEX, BESIDE MOBIL FILLING
                     STATION, LEKKI-EPE EXPRESSWAY, ORIBANWA, LAGOS.
+                  </address>
+                </li>
+                <li className="flex items-start justify-center gap-1.5 ltr:sm:justify-start rtl:sm:justify-end">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    className="size-5 shrink-0 text-gray-200 shadow-sm"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+
+                  <address className="-mt-0.5 flex-1 text-gray-200 not-italic">
+                    Ibadan Office: Off Lagos-Ibadan Expressway, Ade Ojo Estate,
+                    Old Ife Road, Sawmill, Ibadan.
                   </address>
                 </li>
               </ul>

@@ -97,7 +97,7 @@ const FeaturedProjects = () => {
       {/* KAP Property CTA */}
       <section
         id="featured-projects"
-        className="scroll-mt-20  bg-[#F9FCF7] py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8"
+        className="scroll-mt-20 bg-[#F9FCF7] py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8"
       >
         <div className="max-w-7xl mx-auto">
           <div className="relative overflow-hidden rounded-3xl bg-white shadow-xl hover:shadow-2xl transition-shadow duration-500">
@@ -149,15 +149,18 @@ const FeaturedProjects = () => {
                     Starting from
                   </span>
                   <span className="text-2xl font-extrabold text-[#6AB536]">
-                    ₦25,000,000
+                    ₦30,000,000
                   </span>
                 </div>
 
                 {/* Description */}
                 <p className="text-gray-700 text-sm sm:text-base leading-relaxed mb-6">
-                  Premium commercial suites in the heart of Ibadan's aviation
-                  hub. Joint venture with Oyo State Government offering absolute
-                  legal security for your investment.
+                  Experience the new standard of commerce at Kingsbridge
+                  Aviation Plaza (KAP), a premium destination for business,
+                  shopping and investment in Ibadan. Featuring a range of Luxury
+                  and Royal business suites ranging from 22 SQM to 223 SQM.
+                  Developed by Kingsbridge Construction and Facility Management
+                  Ltd, in strategic partnership with the Oyo State Government.
                 </p>
 
                 {/* CTA Buttons */}
